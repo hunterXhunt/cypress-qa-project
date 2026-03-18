@@ -1,0 +1,23 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "lockedUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "perfUser": {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "wrong_user",
+    "password": "wrong_password"
+  },
+  "checkoutInfo": {
+    "firstName": "Michel",
+    "lastName": "Kouame",
+    "postalCode": "75001"
+  }
+}

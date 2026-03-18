@@ -1,0 +1,18 @@
+# Node
+node_modules/
+
+# Cypress artifacts
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress/reports/json/
+cypress/reports/merged/
+cypress/reports/html/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
